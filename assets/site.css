@@ -173,3 +173,10 @@ main.doc a.gnode:hover{background:#e3f4ef;text-decoration:none}
 /* Hebrew translation added after an English term: MATCH (התאמה) */
 main.doc .gl{color:#5a5a5a;font-size:.93em;unicode-bidi:isolate}
 main.doc .gl a.term{font-weight:600}
+
+/* item codes (RR-07, CL-09 ...) linked to the key page */
+main.doc a.idref{color:inherit;border-bottom:1.5px dashed #8a6d00;text-decoration:none;white-space:nowrap}
+main.doc a.idref:hover{background:#fff4c2;border-bottom-style:solid}
+/* key page */
+table.keys td.kp{font-weight:700;font-family:Consolas,"Courier New",monospace;white-space:nowrap}
+table.keys tr:target{background:#fff4c2}
