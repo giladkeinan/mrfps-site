@@ -147,3 +147,20 @@ a.graph-ex:hover{background:#c9ebe1}
 /* linked words in the text are bold, on every page */
 main.doc a.term,
 main.doc a.pilot{font-weight:700}
+
+/* concept map on the home page: the meta-principles box is an HTML link over the image */
+figure.cmap{position:relative;margin:12px auto;container-type:inline-size}
+figure.cmap img{margin:0;width:100%}
+a.cmap-pr{position:absolute;left:1.5%;right:1.4%;top:80.2%;height:14.4%;display:flex;flex-direction:column;
+  justify-content:center;align-items:center;gap:.35cqw;background:#fff;border:1.5px dashed #b9b9b9;border-radius:1cqw;
+  text-decoration:none;color:#222;text-align:center;padding:0 1cqw}
+a.cmap-pr .t{font-weight:700;font-size:1.65cqw}
+a.cmap-pr .go{font-weight:400;color:var(--accent,#1a5fb4);font-size:.9em}
+a.cmap-pr .l{display:flex;justify-content:center;white-space:nowrap;line-height:1.2}
+a.cmap-pr .pr{display:flex;flex-direction:column;align-items:center;padding:0 1.1cqw}
+a.cmap-pr .pr+.pr{border-right:1px solid #d6d6d6}
+a.cmap-pr .pr b{font-size:1.4cqw;font-weight:600}
+a.cmap-pr .pr i{font-style:normal;font-size:1.1cqw;color:#6b6b6b}
+a.cmap-pr .t,a.cmap-pr .go{white-space:nowrap}
+a.cmap-pr:hover{border-color:var(--accent,#1a5fb4);background:#f3f8ff}
+a.cmap-pr:hover .t{text-decoration:underline}
