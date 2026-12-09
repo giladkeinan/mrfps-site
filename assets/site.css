@@ -144,6 +144,6 @@ a.graph-ex:hover{background:#c9ebe1}
 .graph-box .gi{color:#0f7b6c}
 .side a.ext-nav{color:#0f6b5c;font-size:13px}
 
-/* home page: linked words in the text are bold */
-body[data-page="index"] main.doc a.term,
-body[data-page="index"] main.doc a.pilot{font-weight:700}
+/* linked words in the text are bold, on every page */
+main.doc a.term,
+main.doc a.pilot{font-weight:700}
