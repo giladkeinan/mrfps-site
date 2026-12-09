@@ -164,3 +164,8 @@ a.cmap-pr .pr i{font-style:normal;font-size:1.1cqw;color:#6b6b6b}
 a.cmap-pr .t,a.cmap-pr .go{white-space:nowrap}
 a.cmap-pr:hover{border-color:var(--accent,#1a5fb4);background:#f3f8ff}
 a.cmap-pr:hover .t{text-decoration:underline}
+
+/* node codes that are nodes in the illustrative graph (TSK-12, MIS-EVAC-001 ...) */
+main.doc a.gnode{color:#0f6b5c;font-weight:700;white-space:nowrap;border-bottom:2px dotted #5fb8a3;direction:ltr;unicode-bidi:isolate}
+main.doc a.gnode:after{content:"◉";font-size:.62em;vertical-align:super;margin-inline-start:1px;color:#0f7b6c}
+main.doc a.gnode:hover{background:#e3f4ef;text-decoration:none}
