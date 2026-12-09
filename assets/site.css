@@ -169,3 +169,7 @@ a.cmap-pr:hover .t{text-decoration:underline}
 main.doc a.gnode{color:#0f6b5c;font-weight:700;white-space:nowrap;border-bottom:2px dotted #5fb8a3;direction:ltr;unicode-bidi:isolate}
 main.doc a.gnode:after{content:"◉";font-size:.62em;vertical-align:super;margin-inline-start:1px;color:#0f7b6c}
 main.doc a.gnode:hover{background:#e3f4ef;text-decoration:none}
+
+/* Hebrew translation added after an English term: MATCH (התאמה) */
+main.doc .gl{color:#5a5a5a;font-size:.93em;unicode-bidi:isolate}
+main.doc .gl a.term{font-weight:600}
