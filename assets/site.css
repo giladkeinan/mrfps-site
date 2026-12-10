@@ -223,3 +223,8 @@ figure.ovl .ob span{white-space:nowrap}
 figure.ovl .ob a{color:inherit;font-weight:inherit;background:none}
 figure.ovl .ob a.term,figure.ovl .ob a.idref{text-decoration:underline dotted;text-underline-offset:.25em}
 figure.ovl .ob a:hover{color:var(--accent,#1a5fb4)}
+
+/* question bank */
+ol.qb{padding-inline-start:2.4em}
+ol.qb li{margin:.25em 0;padding:.1em .3em;border-radius:4px}
+ol.qb li:target,h2:target,h3:target{background:#fff3c4}
