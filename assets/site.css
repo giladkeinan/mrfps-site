@@ -230,3 +230,28 @@ ol.qb li{margin:.25em 0;padding:.1em .3em;border-radius:4px}
 ol.qb li:target,h2:target,h3:target{background:#fff3c4}
 .sw{display:inline-block;width:1.4em;height:1.1em;border:1px solid #888;border-radius:3px;vertical-align:middle}
 .retired{display:inline-block;background:#fde8e8;color:#8a1f1f;border-radius:4px;padding:0 .35em;font-size:.9em}
+.lp-nav{font-weight:700}
+.lp-map{display:flex;flex-wrap:wrap;gap:.4em;margin:0 0 1.2em}
+.lp-step{flex:1 1 8em;text-align:center;padding:.45em .5em;border:1px solid #c9d3e0;border-radius:6px;background:#f6f8fb;color:#2a3b55;text-decoration:none;font-size:.92em}
+.lp-step.cur{background:#1f4e8c;color:#fff;border-color:#1f4e8c;font-weight:700}
+.lp-step.done:not(.cur)::after{content:" ✓";color:#3a9d5d;font-weight:700}
+.lp-step.soon{color:#999;border-style:dashed;background:#fff}
+.lp-step small{display:block;font-size:.75em}
+.lp-lead{font-size:1.15em;line-height:1.7}
+.lp-big{font-size:1.3em;text-align:center;background:#f6f8fb;border-radius:8px;padding:.8em}
+.lp-ideas li,.lp-steps li{margin:.5em 0;line-height:1.7}
+.lp-case{border-right:5px solid #2b7bb9;background:#eef6fc;border-radius:6px;padding:.6em 1em;margin:1.4em 0}
+.lp-case-h{font-weight:700;color:#1f4e8c;margin-bottom:.3em}
+.lp-terms{border:1px solid #d9dfe7;border-radius:6px;padding:.6em 1em;margin:1.4em 0;background:#fcfcfd}
+.lp-terms-h{font-weight:700;margin-bottom:.3em}
+.lp-terms dl{display:grid;grid-template-columns:max-content 1fr;gap:.3em 1em;margin:0}
+.lp-terms dd{margin:0}
+.lp-quiz{border-top:2px solid #d9dfe7;margin-top:2em}
+.lp-q{margin:1em 0}
+.lp-a{display:block;width:100%;text-align:right;margin:.25em 0;padding:.45em .7em;border:1px solid #c9d3e0;border-radius:6px;background:#fff;font:inherit;cursor:pointer}
+.lp-a:hover:not(:disabled){background:#f0f4f9}
+.lp-a.ok{background:#e3f4e8;border-color:#3a9d5d}
+.lp-a.no{background:#fde8e8;border-color:#d64545}
+.lp-why{background:#f6f8fb;border-radius:6px;padding:.4em .7em}
+.lp-done{font-weight:700;color:#2d7a48}
+.lp-next{margin-top:2em;font-size:1.1em}
