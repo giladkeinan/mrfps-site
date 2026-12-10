@@ -180,3 +180,34 @@ main.doc a.idref:hover{background:#fff4c2;border-bottom-style:solid}
 /* key page */
 table.keys td.kp{font-weight:700;font-family:Consolas,"Courier New",monospace;white-space:nowrap}
 table.keys tr:target{background:#fff4c2}
+
+/* concept map drawn in HTML (home page) */
+figure.cmap-html{container-type:normal;max-width:1100px;font-size:15px;line-height:1.5}
+.cmap-html a.cm-h{display:block;font-weight:700;color:inherit;text-decoration:none}
+.cmap-html a.cm-h:hover{text-decoration:underline}
+.cmap-html .cm-a{border:2px solid #4a7fd6;background:#eef4fd;border-radius:10px;padding:10px 14px;text-align:center}
+.cmap-html .cm-a .cm-h{font-size:1.1em}
+.cmap-html .cm-l{color:#555;margin-top:4px}
+.cmap-html .cm-row{display:flex;align-items:stretch;gap:0;margin-top:22px;position:relative}
+.cmap-html .cm-b{flex:1 1 0;min-width:0;border:1.5px solid #c9c9c3;border-radius:10px;background:#fff;padding:10px 8px;text-align:center;position:relative}
+.cmap-html .cm-b::before{content:"";position:absolute;top:-23px;left:50%;height:21px;border-left:2px dashed #4a7fd6}
+.cmap-html .cm-b .cm-s{color:#666;font-size:.9em;border-bottom:1px solid #ddd;padding-bottom:6px;margin-bottom:6px}
+.cmap-html .cm-i{padding:3px 0}
+.cmap-html .cm-arr{flex:0 0 auto;align-self:center;padding:0 4px;color:#222;font-size:.9em}
+.cmap-html .cm-loop{margin:6px 10% 0;border:2px dashed #4a7fd6;border-top:0;height:16px;border-radius:0 0 4px 4px;position:relative}
+.cmap-html .cm-loop::after{content:"▲";position:absolute;right:-8px;top:-12px;color:#4a7fd6;font-size:13px}
+.cmap-html .cm-loop span{position:absolute;top:22px;left:0;right:0;text-align:center;color:#2f66c4;font-size:.95em}
+.cmap-html a.cmap-pr{position:static;margin-top:44px;height:auto;padding:10px 6px;border:2px dashed #c9c9c3;border-radius:10px}
+.cmap-html a.cmap-pr .t{font-size:1.05em}
+.cmap-html a.cmap-pr .l{flex-wrap:wrap;white-space:normal}
+.cmap-html a.cmap-pr .pr{padding:2px 10px}
+.cmap-html a.cmap-pr .pr b{font-size:.95em}
+.cmap-html a.cmap-pr .pr i{font-size:.8em}
+@media (max-width:760px){
+  .cmap-html .cm-row{flex-direction:column;gap:8px}
+  .cmap-html .cm-arr{transform:rotate(-90deg);padding:0}
+  .cmap-html .cm-b::before{display:none}
+  .cmap-html .cm-loop{display:none}
+}
+.cmap-html .cm-b,.cmap-html .cm-l{font-size:clamp(12.5px,1.25vw,15px)}
+.cmap-html .cm-b a.term,.cmap-html .cm-l a.term,.cmap-html .cm-loop a.term{white-space:nowrap}
