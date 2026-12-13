@@ -125,4 +125,21 @@
     };
     cf.addEventListener('input', apply); kfs.forEach(function (k) { k.addEventListener('change', apply); });
   }
+  // ---------- kind labels: link each category tag to its section in the concepts index
+  var KN = {}; Object.keys(KC).forEach(function (k) { KN[k] = 'k-' + KC[k]; });
+  document.querySelectorAll('h2.kh[data-k]').forEach(function (h) {
+    var id = KN[h.getAttribute('data-k')]; if (id && !h.id) h.id = id;
+  });
+  document.querySelectorAll('.cbox-h span.kind').forEach(function (sp) {
+    var k = sp.textContent.trim(), id = KN[k]; if (!id) return;
+    var a = document.createElement('a');
+    a.className = sp.className + ' kind-link';
+    a.href = 'concepts.html#' + id;
+    a.title = 'סוג הפריט: ' + k + ' · לרשימת כל הפריטים מסוג זה במפתח המושגים';
+    a.textContent = sp.textContent;
+    sp.parentNode.replaceChild(a, sp);
+  });
+  if (/^#k-/.test(location.hash)) {
+    var kt = document.getElementById(location.hash.slice(1)); if (kt) kt.scrollIntoView();
+  }
 })();
